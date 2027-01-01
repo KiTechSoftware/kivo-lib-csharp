@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>KiTechSoftware.Kivo</PackageId>
+    <Version>0.1.0</Version>
+    <Description>Managed Kivo 1.0 library for .NET.</Description>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="xid-ranges.json" />
+    <None Include="../LICENSE-Unicode.txt" Pack="true" PackagePath="licenses/" />
+    <None Include="../LICENSE" Pack="true" PackagePath="licenses/" />
+  </ItemGroup>
+</Project>
